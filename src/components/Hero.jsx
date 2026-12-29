@@ -185,7 +185,7 @@ export default function Hero() {
             display: "inline-block",
             animation: "blink 1.5s ease infinite",
           }} />
-          SYSTEM.KERNEL :: v0.0.1
+          SYSTEM.KERNEL :: v0.0.2
         </div>
 
 

@@ -8,6 +8,15 @@ import { FaAws, FaGoogle } from "react-icons/fa6";
 
 const BADGES = [
   {
+    id: "ac402fa1-7e09-4ae6-b76d-f4fa090cc100",
+    image: "https://images.credly.com/images/e3541a0c-dd4a-4820-8052-5001006efc85/linkedin_thumb_blob",
+    provider: "AWS",
+    title: "Academy Cloud Foundations",
+    subtitle: "Architecture, Core Services & Pricing",
+    date: "2026",
+    color: "#FF9900"
+  },
+  {
     id: "9c7678c1-5819-4136-953e-b9df324509aa",
     image: "https://images.credly.com/images/7623fefd-ebbd-4d8f-a053-f41dca852d9e/linkedin_thumb_image.png",
     provider: "GCP",
